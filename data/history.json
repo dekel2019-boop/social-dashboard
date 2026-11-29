@@ -1570,5 +1570,30 @@
    "avg_views": 56,
    "updated_at": "2026-11-28T14:01:08.689Z"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "facebook": {
+   "followers": 1285,
+   "fans": 1285,
+   "reach": 2,
+   "views": 3,
+   "engagement": 2,
+   "posts": 25,
+   "post_reactions": 52,
+   "post_comments": 1,
+   "post_shares": 53,
+   "updated_at": "2026-11-29T14:03:31.401Z"
+  },
+  "telegram": {
+   "followers": 3370,
+   "photos": 1070,
+   "videos": 92,
+   "links": 805,
+   "posts": 5,
+   "views": 329,
+   "avg_views": 66,
+   "updated_at": "2026-11-29T14:03:31.879Z"
+  }
  }
 ]
