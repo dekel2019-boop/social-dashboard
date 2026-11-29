@@ -164,6 +164,12 @@ for (const [name, enabled, collect] of jobs) {
     record[name] = { ...(await collect()), updated_at: new Date().toISOString() };
     console.log(`${name}: ok`);
   } catch (e) {
+    // Apify answers 402 when the monthly free credit is used up. That is a billing state, not a bug:
+    // keep the run green (Facebook/Telegram still saved) and leave a visible warning instead.
+    if (name === 'tiktok' && /HTTP 402 from api\.apify\.com/.test(e.message)) {
+      console.log(`::warning title=TikTok skipped (Apify credit)::${e.message}`);
+      continue;
+    }
     failed = true;
     console.error(`${name} failed: ${e.message}`);
   }
