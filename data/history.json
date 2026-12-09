@@ -1817,5 +1817,41 @@
    "avg_views": 65,
    "updated_at": "2026-12-08T16:30:13.263Z"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "tiktok": {
+   "followers": 9168,
+   "following": 61,
+   "likes": 57100,
+   "videos": 107,
+   "views": 3025478,
+   "comments": 2511,
+   "shares": 5601,
+   "saves": 9602,
+   "updated_at": "2026-12-09T18:46:45.438Z"
+  },
+  "facebook": {
+   "followers": 1285,
+   "fans": 1285,
+   "reach": 4,
+   "views": 4,
+   "engagement": 0,
+   "posts": 25,
+   "post_reactions": 52,
+   "post_comments": 1,
+   "post_shares": 53,
+   "updated_at": "2026-12-09T18:46:49.749Z"
+  },
+  "telegram": {
+   "followers": 3360,
+   "photos": 1130,
+   "videos": 92,
+   "links": 819,
+   "posts": 5,
+   "views": 335,
+   "avg_views": 67,
+   "updated_at": "2026-12-09T18:46:50.307Z"
+  }
  }
 ]
