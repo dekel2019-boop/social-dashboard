@@ -2037,27 +2037,27 @@
  {
   "date": "2026-12-16",
   "tiktok": {
-   "followers": 9164,
+   "followers": 9144,
    "following": 61,
    "likes": 57100,
    "videos": 107,
-   "views": 3025656,
-   "comments": 2506,
+   "views": 3025660,
+   "comments": 2524,
    "shares": 5601,
    "saves": 9602,
-   "updated_at": "2026-12-16T01:00:06.510Z"
+   "updated_at": "2026-12-16T15:54:18.043Z"
   },
   "facebook": {
    "followers": 1286,
    "fans": 1286,
-   "reach": 10,
-   "views": 11,
-   "engagement": 0,
+   "reach": 6,
+   "views": 8,
+   "engagement": 2,
    "posts": 25,
    "post_reactions": 54,
    "post_comments": 1,
    "post_shares": 53,
-   "updated_at": "2026-12-16T01:00:11.250Z"
+   "updated_at": "2026-12-16T15:54:22.993Z"
   },
   "telegram": {
    "followers": 3350,
@@ -2065,9 +2065,9 @@
    "videos": 92,
    "links": 825,
    "posts": 5,
-   "views": 320,
-   "avg_views": 64,
-   "updated_at": "2026-12-16T01:00:11.872Z"
+   "views": 340,
+   "avg_views": 68,
+   "updated_at": "2026-12-16T15:54:26.018Z"
   }
  }
 ]
